@@ -1,0 +1,19 @@
+Project: <project name>
+Copyright (c) <year> <project rights holder(s)>
+First covered release or commit: <version or commit>
+Covered material in this release: <identify paths and assets, e.g. src/core/
+  and tests/core/ only, excluding the materials listed below>
+Separate terms and exclusions: <list actual paths, licenses and notices,
+  e.g. third_party/parser/ under MIT, third_party/client/ under Apache-2.0
+  with its LICENSE and applicable NOTICE, and assets/ under separate terms>
+Changes to covered material: <brief summary or location of change log>
+Optional contact for notices and reinstatement: <monitored channel, if any>
+
+The material identified as covered is licensed under the
+Public No-Anthropic License 1.0 (LicenseRef-PNAL-1.0). See LICENSE.
+This designation preserves independent permissions and the terms of
+excluded material.
+
+Remove unused fields and replace examples before distribution. Include the
+applicable upstream terms, credits, notices and modification records
+with your distribution.

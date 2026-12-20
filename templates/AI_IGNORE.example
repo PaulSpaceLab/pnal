@@ -1,0 +1,16 @@
+# PNAL 1.0 section 4. Protect covered paths from Anthropic tools.
+# Illustrative gitignore-style paths, relative to a project root.
+# Adapt to your editor's .aiexclude or .cursorignore syntax and actual scope.
+# For Claude Code see claude-settings.example.json and the project guide.
+# Test on dummy files first. Include generated artifacts, copies and logs.
+# These patterns may also exclude other models. They cannot enforce PNAL.
+# Disable Claude fallback in both editor and gateway. Revoke repository
+# access and check inherited bots, indexing, terminals and MCP separately.
+/src/core/
+/tests/core/
+/build/
+/dist/
+/logs/
+*.patch
+*.diff
+*.dmp

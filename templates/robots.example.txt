@@ -1,0 +1,24 @@
+# Verify current crawler names and policies with the provider before deployment.
+# Merge with existing /robots.txt on a host you control. Use / only for a
+# dedicated site. On shared sites, replace / below with the covered paths.
+# PNAL 1.0 section 4 permits parsing these rules solely for compliance.
+# PNAL 1.0 section 6 reserves targeted text and data mining rights.
+# Scope these rules to Anthropic crawlers and the paths you license.
+# These crawl rules do not enforce access control or express every legal term.
+# A file inside a repository does not configure the hosting platform.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+# Optional legacy identifiers. Do not assume they are still active.
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /

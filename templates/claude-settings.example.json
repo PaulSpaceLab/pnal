@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/src/core/**)",
+      "Edit(/src/core/**)",
+      "Read(/tests/core/**)",
+      "Edit(/tests/core/**)",
+      "Read(/build/**)",
+      "Edit(/build/**)",
+      "Read(/dist/**)",
+      "Edit(/dist/**)",
+      "Read(/logs/**)",
+      "Edit(/logs/**)"
+    ]
+  }
+}
