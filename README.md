@@ -16,6 +16,12 @@
 
 Custom identifier `LicenseRef-PNAL-1.0`. The English text controls, subject to mandatory law.
 
+## Related Licensing Approaches
+
+If you are exploring [MITNC-1.0 (MIT + NO CLAUDE License)](https://github.com/the-shop/mitnc) or other licensing approaches that restrict Anthropic's access to published work, PNAL 1.0 offers an independent alternative with explicit restrictions on Claude processing, including private use, along with bilingual documentation and practical adoption templates.
+
+Each license reflects a different policy choice for rights holders.
+
 ## Quick start
 
 Before switching, check your rights in each contribution and dependency. Obtain any missing permissions or exclude the affected files. Earlier grants remain in effect for the material they cover.
